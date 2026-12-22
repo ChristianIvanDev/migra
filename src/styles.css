@@ -156,18 +156,6 @@ select {
   letter-spacing: -0.01em;
 }
 
-.marca__sello {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--marca);
-  color: var(--sobre-marca);
-  font-size: 0.95rem;
-  box-shadow: inset 0 0 0 3px var(--marca), inset 0 0 0 4.5px var(--sobre-marca);
-}
-
 .cabecera__acciones {
   display: flex;
   align-items: center;

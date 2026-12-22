@@ -57,7 +57,7 @@ export function App() {
     <div className="app">
       <header className="cabecera">
         <a className="marca" href="./">
-          <span className="marca__sello" aria-hidden="true">M</span>
+          <img className="marca__logo" src="favicon.svg" alt="" width="34" height="34" />
           <span>Migra</span>
         </a>
         <div className="cabecera__acciones">

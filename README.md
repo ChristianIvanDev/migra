@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Migra
 
 **De un esquema a otro sin perder datos por sorpresa.** Pegas el SQL de la versión que tienes y el de la que quieres, y Migra escribe la migración para PostgreSQL, MySQL o SQLite. Cada paso dice si es seguro, si puede fallar con tus datos o si borra información. Lo destructivo queda comentado hasta que lo revises.
